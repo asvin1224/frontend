@@ -1,0 +1,69 @@
+@import "./vari";
+
+* {
+    font-family: "Roboto", sans-serif;
+}
+
+
+.main {
+    width: fit-content;
+    justify-content: center;
+    margin: auto;
+    display: flex;
+    gap: 25px;
+}
+
+
+.twitter {
+    height: 300px;
+    width: 250px;
+    border: 2px solid $black_color;
+}
+
+.twitter_icon {
+    text-align: center;
+}
+
+.header {
+    font-weight: bold;
+    text-align: center;
+}
+
+.content {
+    font-size: 14px;
+    text-align: center;
+    color: #5c5555;
+}
+
+@mixin read_more {
+   
+    color: $black_color;
+    width: 210px;
+    margin-left: 15px; 
+    padding: 7px;
+
+}
+
+.readmore {
+    background-color: $black_color;
+    color: $white_color;
+
+    width: 50%;
+    margin-left: 15px
+}
+
+.instagram{
+
+background-color: $pink-color;
+color: $white_color;
+    @extend .twitter
+
+}
+
+
+
+
+.youtube{
+@extend .twitter
+  
+}

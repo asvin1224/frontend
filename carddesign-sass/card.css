@@ -1,0 +1,45 @@
+* {
+  font-family: "Roboto", sans-serif;
+}
+
+.main {
+  width: -moz-fit-content;
+  width: fit-content;
+  justify-content: center;
+  margin: auto;
+  display: flex;
+  gap: 25px;
+}
+
+.twitter, .youtube, .instagram {
+  height: 300px;
+  width: 250px;
+  border: 2px solid black;
+}
+
+.twitter_icon {
+  text-align: center;
+}
+
+.header {
+  font-weight: bold;
+  text-align: center;
+}
+
+.content {
+  font-size: 14px;
+  text-align: center;
+  color: #5c5555;
+}
+
+.readmore {
+  background-color: black;
+  color: white;
+  width: 50%;
+  margin-left: 15px;
+}
+
+.instagram {
+  background-color: rgb(255, 14, 95);
+  color: white;
+}/*# sourceMappingURL=card.css.map */
